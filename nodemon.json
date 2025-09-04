@@ -1,0 +1,4 @@
+{
+  "watch": ["server.js", "routes/", "public/"],
+  "ext": "js,json,html,css"
+}

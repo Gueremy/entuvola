@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viaje Cósmico</title>
+    <link rel="stylesheet" href="/css/viaje.css">
+</head>
+<body>
+    <div id="video-background" class="video-background">
+        <div id="player"></div>
+    </div>
+
+    <!-- Reproductor de música oculto -->
+    <div id="music-player" style="position: absolute; top: -9999px; left: -9999px;"></div>
+
+    <a href="index.html" class="back-button">Volver a la realidad 🌀</a>
+
+    <div class="controls-right">
+        <button id="toggle-controls-button" class="control-button">Controles ⚙️</button>
+        <div id="control-options" class="control-options">
+            <button id="add-video-button" class="control-button">Sugerir Video ➕</button>
+            <button id="skip-video-button" class="control-button">Saltar Visual ⏭️</button>
+            <button id="skip-music-button" class="control-button">Cambiar Música 🎶</button>
+        </div>
+    </div>
+
+    <div class="music-info">
+        <p id="music-title">Cargando música...</p>
+    </div>
+
+    <!-- Modal para sugerir video -->
+    <div id="suggestion-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <button id="close-modal-button" class="close-button">&times;</button>
+            <h2>Sugerir un Video</h2>
+            <p>Pega la URL de YouTube para el viaje cósmico.</p>
+            <form id="suggestion-modal-form">
+                <input type="url" id="video-url-input" placeholder="https://www.youtube.com/watch?v=..." required>
+                <button type="submit">Enviar Sugerencia</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/viaje.js"></script>
+</body>
+</html>

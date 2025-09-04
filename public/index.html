@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Qué veo volao?</title>
+    <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+    <script async src="https://www.tiktok.com/embed.js"></script>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>¿Qué veo volao?</h1>
+
+        <section class="randomizer">
+            <button id="random-button" class="main-button">Tírame algo, ando cósmico 🌈</button>
+            <h2 id="selected-title"></h2>
+            <div id="vote-section" class="vote-section">
+                <button class="vote-button" data-vote="fire">🔥 Me voló la cabeza</button>
+                <button class="vote-button" data-vote="meh">😐 Meh</button>
+                <button class="vote-button" data-vote="poop">💩 Una basura</button>
+            </div>
+
+            <!-- Contenedor para el video embebido -->
+            <div id="content-player-container" class="content-player-container">
+                <div id="player-wrapper" class="player-wrapper"></div>
+                <div class="player-controls">
+                    <button id="close-player-button" class="player-control-button">Cerrar ❌</button>
+                    <button id="next-content-button" class="player-control-button">Siguiente ⏭️</button>
+                </div>
+            </div>
+
+            <a href="viaje.html" class="main-button" style="margin-top: 1rem; background-color: #1B5E20; display: inline-block; text-decoration: none;">Iniciar Viaje Cósmico 🚀</a>
+        </section>
+
+        <section class="suggestion-form">
+            <h2>¿Tienes una sugerencia?</h2>
+            <!-- 4. Formulario de sugerencias -->
+            <form id="suggestion-form">
+                <div class="form-group">
+                    <label for="title">Título del contenido:</label>
+                    <input type="text" id="title" name="title" required>
+                </div>
+                <div class="form-group">
+                    <label for="url">URL:</label>
+                    <input type="url" id="url" name="url" placeholder="https://..." required>
+                </div>
+                <div class="form-group">
+                    <label for="type">Tipo de contenido:</label>
+                    <select id="type" name="type">
+                        <option value="video">Video</option>
+                        <option value="música">Música</option>
+                        <option value="serie">Serie</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-button">Enviar</button>
+            </form>
+            <p id="success-message" class="success-message"></p>
+        </section>
+    </div>
+
+    <section id="ranking-section" class="ranking-section">
+        <h2>🏆 Ranking Cósmico</h2>
+        <ul id="ranking-list">
+            <!-- El ranking se generará aquí con JS -->
+        </ul>
+    </section>
+
+    <script src="/js/main.js"></script>
+
+</body>
+</html>
